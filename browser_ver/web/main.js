@@ -263,7 +263,7 @@ function drawReleaseDialog() {
 
 // Same 8-slot picker as PetScreen.swift's langCodes/isDexKorean, kept in
 // the same order since it's also the raw index tp_set_language() expects.
-const LANG_CODES = ["ES", "EN", "FR", "DE", "IT", "PT", "KR", "kr"];
+const LANG_CODES = ["ES", "EN", "FR", "DE", "IT", "TW", "JP", "jp"];
 const SND_PILL = { x: 34, y: 296, w: 96, h: 30 };
 const LANG_PILL = { x: 336, y: 296, w: 96, h: 30 };
 // Settings pill labels come from the string table (S_SND_OFF/VIB/FULL).
